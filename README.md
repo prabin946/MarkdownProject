@@ -8,9 +8,8 @@ Este proyecto es para practicar git y github
 -■ [License](#license) 
 
 ### Introduction 
+![Project Logo](images/logo.jpeg). 
 ### Features 
 ### Installation 
 ### Usage 
 ### License 
-
-

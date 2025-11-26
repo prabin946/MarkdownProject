@@ -1,5 +1,8 @@
 # Markdown and Git Homework.
 Este proyecto es para practicar git y github
+
+Notice the first dash (–) — it’s a Unicode en dash (U+2013) instead of two normal ASCII hyphens (--). Git doesn’t recognize it.
+
 ## Table of Contents. 
 -■ [Introduction](#introduction) 
 -■ [Features](#features) 

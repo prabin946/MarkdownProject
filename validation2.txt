@@ -1,0 +1,116 @@
+commit e95c2818cd29ebf03e5efa591444e8858be6af74
+Merge: 6c11c88 74778f6
+Author: prabin <y5274210w@iespoblenou.org>
+Date:   Thu Nov 27 12:57:28 2025 +0100
+
+    Merge pull request #2 from prabin946/feature/1-contribution-guidelines
+    
+    Add contribution guidelines
+
+commit 74778f6d7481320ecc41053b359574a5b7ddf5ac
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Thu Nov 27 11:39:28 2025 +0100
+
+    Add contribution guidelines
+
+ CONTRIBUTING.md | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit 6c11c88ca309269cad43dfcfe34be860dbf918c1
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 26 12:33:56 2025 +0100
+
+    Added images folder
+
+ images/logo.jpeg | Bin 0 -> 5425 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit f9a3babfcb551d42e14c4fe8315deaac136dd817
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 26 09:40:39 2025 +0100
+
+    Update Introduction of README.md
+
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 69e7279dbbfdf333879bffeafecd84f45a58db1b
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 26 09:29:12 2025 +0100
+
+    Add validation 1 file
+
+ validation1.txt | 71 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 71 insertions(+)
+
+commit c57b8fa41f3606f18e1210b4917b2ffc6f42dce5
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 09:38:43 2025 +0100
+
+    Merge add-license branch into main
+
+ LICENSE.md | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 50d1aba215f62e7583bfb66438e2a5fbfac577b0
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 09:30:57 2025 +0100
+
+    Enhance README with formatting
+
+ README.md | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+commit ac711734593899995b3288f4309c392f35ae7cf6
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 09:13:39 2025 +0100
+
+    Add feature list table to README
+
+ README.md | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 3c7ea21ab554df4530750ea07cdf02a165652d9e
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 09:05:58 2025 +0100
+
+    Add project logo to README
+
+ README.md | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+commit 96bcfb117fc1ff4b23e6f2c959ec7efa52a2b7a2
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 08:56:13 2025 +0100
+
+    Add hyperlinks to README
+
+ README.md | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit 7ff44f647a2ad23c68a707986546b0737a4a28ca
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 08:52:18 2025 +0100
+
+    Add Table of Contents to README
+
+ README.md | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit a65db6e708947439181ce35cc9146939966f1171
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 08:41:21 2025 +0100
+
+    Add README with project introduction
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 398295cb733c69b68a325f1fd74e3dd4f94f6dc5
+Author: Prabin <y5274210w@iespoblenou.org>
+Date:   Wed Nov 19 08:29:48 2025 +0100
+
+    Initial commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
